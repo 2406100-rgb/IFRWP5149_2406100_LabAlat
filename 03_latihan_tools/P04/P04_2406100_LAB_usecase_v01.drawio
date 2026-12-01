@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Halaman-1" id="02hLKv3zN3qJ087jI7k3">
-        <mxGraphModel dx="827" dy="794" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1450" dy="1370" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -144,6 +144,441 @@
                 </mxCell>
                 <mxCell id="FLhgAJo4zmXmfWqdLho9-12" edge="1" parent="1" source="G49Yb1pEKQFsPPkat8zu-5" style="edgeStyle=none;html=1;entryX=0.953;entryY=0.245;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="FLhgAJo4zmXmfWqdLho9-11">
                     <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="YEz8Zb2b6fPLs9RSngla" name="Page-2">
+        <mxGraphModel grid="1" page="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="sys" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=13;fontStyle=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;" value="SIKlinik - Sistem Informasi Pendaftaran Layanan Klinik Kampus" vertex="1">
+                    <mxGeometry height="740" width="1440" x="240" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="g1" edge="1" parent="1" source="mhs" style="endArrow=block;endFill=0;endSize=14;html=1;" target="pasien">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g2" edge="1" parent="1" source="dsn" style="endArrow=block;endFill=0;endSize=14;html=1;" target="pasien">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a0" edge="1" parent="1" source="pasien" style="endArrow=none;html=1;" target="jadwal">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a1" edge="1" parent="1" source="pasien" style="endArrow=none;html=1;" target="bayar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a2" edge="1" parent="1" source="pasien" style="endArrow=none;html=1;" target="daftar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a3" edge="1" parent="1" source="pasien" style="endArrow=none;html=1;" target="batal">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a4" edge="1" parent="1" source="pasien" style="endArrow=none;html=1;" target="riwayat">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a5" edge="1" parent="1" source="petugas" style="endArrow=none;html=1;" target="kelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a6" edge="1" parent="1" source="petugas" style="endArrow=none;html=1;" target="laporan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="i1" edge="1" parent="1" source="daftar" style="endArrow=open;endSize=10;dashed=1;html=1;" target="jadwal">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="i2" edge="1" parent="1" source="daftar" style="endArrow=open;endSize=10;dashed=1;html=1;" target="cek">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="x1" edge="1" parent="1" source="bayar" style="endArrow=open;endSize=10;dashed=1;html=1;" target="daftar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="x2" edge="1" parent="1" source="batal" style="endArrow=open;endSize=10;dashed=1;html=1;" target="daftar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="u0" edge="1" parent="1" source="tambah" style="endArrow=block;endFill=0;endSize=14;html=1;" target="kelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="u1" edge="1" parent="1" source="ubah" style="endArrow=block;endFill=0;endSize=14;html=1;" target="kelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="u2" edge="1" parent="1" source="hapus" style="endArrow=block;endFill=0;endSize=14;html=1;" target="kelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="pasien" parent="1" style="shape=umlActor;html=1;outlineConnect=0;fontSize=12;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" value="Pasien" vertex="1">
+                    <mxGeometry height="60" width="30" x="85" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs" parent="1" style="shape=umlActor;html=1;outlineConnect=0;fontSize=12;verticalLabelPosition=bottom;verticalAlign=top;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="60" width="30" x="20" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="dsn" parent="1" style="shape=umlActor;html=1;outlineConnect=0;fontSize=12;verticalLabelPosition=bottom;verticalAlign=top;" value="Dosen" vertex="1">
+                    <mxGeometry height="60" width="30" x="150" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="petugas" parent="1" style="shape=umlActor;html=1;outlineConnect=0;fontSize=12;verticalLabelPosition=bottom;verticalAlign=top;" value="Petugas&lt;br&gt;Pendaftaran" vertex="1">
+                    <mxGeometry height="60" width="30" x="1720" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="jadwal" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Melihat Jadwal Dokter" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="bayar" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Membayar Administrasi" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="daftar" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Mendaftar Berobat&lt;br&gt;------------------------&lt;br&gt;extension points:&lt;br&gt;Pembayaran, Pembatalan" vertex="1">
+                    <mxGeometry height="120" width="260" x="760" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="batal" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Membatalkan Pendaftaran" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="cek" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Memeriksa Ketersediaan Jadwal" vertex="1">
+                    <mxGeometry height="60" width="260" x="760" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="riwayat" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Melihat Riwayat Kunjungan" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="laporan" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Melihat Laporan Kunjungan" vertex="1">
+                    <mxGeometry height="60" width="220" x="1135" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="kelola" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Kelola Data Dokter&lt;br&gt;{abstract}" vertex="1">
+                    <mxGeometry height="70" width="220" x="1135" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="tambah" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Menambah Data Dokter" vertex="1">
+                    <mxGeometry height="60" width="170" x="1060" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="ubah" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Mengubah Data Dokter" vertex="1">
+                    <mxGeometry height="60" width="170" x="1245" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="hapus" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="Menghapus Data Dokter" vertex="1">
+                    <mxGeometry height="60" width="170" x="1430" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_i1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«include»" vertex="1">
+                    <mxGeometry height="16" width="70" x="603.597" y="206.879" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_i2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«include»" vertex="1">
+                    <mxGeometry height="16" width="70" x="855" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_x1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«extend»&lt;br&gt;condition: pasien memilih&lt;br&gt;bayar administrasi&lt;br&gt;extension point: Pembayaran" vertex="1">
+                    <mxGeometry height="56" width="170" x="552.954" y="250.834" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_x2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«extend»&lt;br&gt;condition: pasien memilih batal&lt;br&gt;(status Menunggu Pembayaran)&lt;br&gt;extension point: Pembatalan" vertex="1">
+                    <mxGeometry height="56" width="190" x="544.478" y="411.293" as="geometry"/>
+                </mxCell>
+                <mxCell id="vo60r-0KlAxQnE2QGs4V-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«include»" vertex="1">
+                    <mxGeometry height="16" width="70" x="603.597" y="206.879" as="geometry"/>
+                </mxCell>
+                <mxCell id="vo60r-0KlAxQnE2QGs4V-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«include»" vertex="1">
+                    <mxGeometry height="16" width="70" x="855" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="vo60r-0KlAxQnE2QGs4V-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«extend»&lt;br&gt;condition: pasien memilih&lt;br&gt;bayar administrasi&lt;br&gt;extension point: Pembayaran" vertex="1">
+                    <mxGeometry height="56" width="170" x="552.954" y="250.834" as="geometry"/>
+                </mxCell>
+                <mxCell id="vo60r-0KlAxQnE2QGs4V-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="«extend»&lt;br&gt;condition: pasien memilih batal&lt;br&gt;(status Menunggu Pembayaran)&lt;br&gt;extension point: Pembatalan" vertex="1">
+                    <mxGeometry height="56" width="190" x="544.478" y="411.293" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="f8AtlkKyYxPPrTg-AICP" name="Page-3">
+        <mxGraphModel grid="1" page="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="30" width="160" x="280" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Mendaftar Berobat" vertex="1">
+                    <mxGeometry height="30" width="720" x="440" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="Aktor" vertex="1">
+                    <mxGeometry height="30" width="160" x="280" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Pasien (Mahasiswa dan Dosen)" vertex="1">
+                    <mxGeometry height="30" width="720" x="440" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="Tujuan" vertex="1">
+                    <mxGeometry height="30" width="160" x="280" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Pasien dapat mendaftar berobat pada slot jadwal dokter yang masih tersedia." vertex="1">
+                    <mxGeometry height="30" width="720" x="440" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="62" width="160" x="280" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Pasien melihat jadwal dokter, memilih slot yang tersedia, lalu mendaftar berobat. Sebelum disimpan, sistem memeriksa ketersediaan jadwal. Pendaftaran yang tercatat berstatus &quot;Menunggu Pembayaran&quot;; setelah itu pasien dapat membayar administrasi (status &quot;Terdaftar&quot;) atau membatalkan pendaftaran yang belum dibayar (status &quot;Dibatalkan&quot;)." vertex="1">
+                    <mxGeometry height="62" width="720" x="440" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#dae8fc;align=center;" value="Kegiatan Aktor" vertex="1">
+                    <mxGeometry height="30" width="440" x="280" y="312" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#dae8fc;align=center;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="30" width="440" x="720" y="312" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#e0e0e0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="342" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="1. Pasien memilih menu Daftar Berobat." vertex="1">
+                    <mxGeometry height="46" width="440" x="280" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="2. Sistem menampilkan jadwal dokter beserta slot waktu yang masih tersedia (include: Melihat Jadwal Dokter)." vertex="1">
+                    <mxGeometry height="46" width="440" x="720" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="3. Pasien memilih dokter dan slot waktu yang tersedia." vertex="1">
+                    <mxGeometry height="30" width="440" x="280" y="416" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="4. Sistem menampilkan form pendaftaran berobat." vertex="1">
+                    <mxGeometry height="30" width="440" x="720" y="416" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="5. Pasien mengisi keluhan dan menekan tombol Daftar." vertex="1">
+                    <mxGeometry height="46" width="440" x="280" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="6. Sistem memeriksa ketersediaan jadwal pada slot yang dipilih (include: Memeriksa Ketersediaan Jadwal)." vertex="1">
+                    <mxGeometry height="46" width="440" x="720" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="" vertex="1">
+                    <mxGeometry height="62" width="440" x="280" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="7. Sistem menyimpan pendaftaran dengan status &quot;Menunggu Pembayaran&quot;, lalu menampilkan bukti pendaftaran beserta pilihan Bayar Administrasi dan Batalkan Pendaftaran." vertex="1">
+                    <mxGeometry height="62" width="440" x="720" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#e0e0e0;" value="Skenario Alternative" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="554" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="A1. Slot tidak tersedia (percabangan pada langkah 6)" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="582" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="" vertex="1">
+                    <mxGeometry height="62" width="440" x="280" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="8. Sistem menampilkan pesan bahwa slot sudah tidak tersedia dan menampilkan kembali jadwal dokter (kembali ke langkah 2; pasien memilih slot lain pada langkah 3)." vertex="1">
+                    <mxGeometry height="62" width="440" x="720" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="A2. Pasien membayar administrasi (extend: Membayar Administrasi, extension point: Pembayaran; condition: pasien memilih bayar administrasi setelah langkah 7)" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="672" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="9. Pasien memilih Bayar Administrasi dan melakukan pembayaran." vertex="1">
+                    <mxGeometry height="46" width="440" x="280" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="10. Sistem mencatat pembayaran, mengubah status pendaftaran menjadi &quot;Terdaftar&quot;, dan menampilkan konfirmasi." vertex="1">
+                    <mxGeometry height="46" width="440" x="720" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#f5f5f5;" value="A3. Pasien membatalkan pendaftaran (extend: Membatalkan Pendaftaran, extension point: Pembatalan; condition: status masih &quot;Menunggu Pembayaran&quot; dan pasien memilih batal)" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="746" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="11. Pasien memilih Batalkan Pendaftaran." vertex="1">
+                    <mxGeometry height="46" width="440" x="280" y="774" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="12. Sistem mengubah status pendaftaran menjadi &quot;Dibatalkan&quot;, melepas slot jadwal, dan menampilkan konfirmasi." vertex="1">
+                    <mxGeometry height="46" width="440" x="720" y="774" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fontStyle=1;fillColor=#e0e0e0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="28" width="880" x="280" y="820" as="geometry"/>
+                </mxCell>
+                <mxCell id="gU6XCRnw78GTUxMiaBX8-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Pendaftaran tersimpan dengan status &quot;Menunggu Pembayaran&quot; (jika pasien belum memilih tindak lanjut), &quot;Terdaftar&quot; (setelah A2), atau &quot;Dibatalkan&quot; (setelah A3)." vertex="1">
+                    <mxGeometry height="46" width="880" x="280" y="848" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="SaAMUCBXf3ICXhp6rzeQ" name="Page-4">
+        <mxGraphModel dx="580" dy="548" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="d3XT68nShT5vCxQOYApL-0"/>
+                <mxCell id="d3XT68nShT5vCxQOYApL-1" parent="d3XT68nShT5vCxQOYApL-0"/>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-0" parent="d3XT68nShT5vCxQOYApL-1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#f5f5f5;fontStyle=1;fontSize=13;" value="Pasien (Mahasiswa / Dosen)" vertex="1">
+                    <mxGeometry height="1490" width="450" x="261" y="147" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-1" parent="d3XT68nShT5vCxQOYApL-1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#f5f5f5;fontStyle=1;fontSize=13;" value="Sistem SIKlinik" vertex="1">
+                    <mxGeometry height="1490" width="550" x="711" y="147" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-2" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-22" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-23">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-3" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-23" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-24">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="267"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-4" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-24" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-25">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="486" y="357"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-5" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-25" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-26">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="447"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-6" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-26" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-27">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="486" y="537"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-7" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-27" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-28">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="627"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-8" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-28" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-29">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-9" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-29" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-10" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-30" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-24">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1141" y="357"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-11" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-29" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-31">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-12" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-31" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-32">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-13" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-32" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-33">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="486" y="1017"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-14" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-33" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-34">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-15" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-34" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-35">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="1257"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-16" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-35" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-38">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1101" y="1327"/>
+                            <mxPoint x="1101" y="1547"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-17" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-33" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-36">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="301" y="1137"/>
+                            <mxPoint x="301" y="1397"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-18" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-36" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-37">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="1397"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-19" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-37" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-38">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-20" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-33" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-39">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1231" y="1137"/>
+                            <mxPoint x="1231" y="1597"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-21" edge="1" parent="d3XT68nShT5vCxQOYApL-1" source="qSEgYBa-xSD2JWpw3Dw9-38" style="endArrow=block;endFill=1;html=1;" target="qSEgYBa-xSD2JWpw3Dw9-39">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-22" parent="d3XT68nShT5vCxQOYApL-1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="471" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-23" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Memilih menu Daftar Berobat" vertex="1">
+                    <mxGeometry height="50" width="240" x="366" y="242" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-24" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Menampilkan jadwal dokter dan&lt;br&gt;slot waktu yang tersedia" vertex="1">
+                    <mxGeometry height="50" width="260" x="751" y="332" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-25" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Memilih dokter dan slot waktu" vertex="1">
+                    <mxGeometry height="50" width="240" x="366" y="422" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-26" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Menampilkan form pendaftaran" vertex="1">
+                    <mxGeometry height="50" width="260" x="751" y="512" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-27" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mengisi keluhan dan menekan&lt;br&gt;tombol Daftar" vertex="1">
+                    <mxGeometry height="60" width="240" x="366" y="597" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-28" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Memeriksa ketersediaan jadwal" vertex="1">
+                    <mxGeometry height="50" width="260" x="751" y="692" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-29" parent="d3XT68nShT5vCxQOYApL-1" style="rhombus;html=1;whiteSpace=wrap;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" value="Slot&lt;br&gt;tersedia?" vertex="1">
+                    <mxGeometry height="80" width="170" x="796" y="777" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-30" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Menampilkan pesan slot&lt;br&gt;tidak tersedia" vertex="1">
+                    <mxGeometry height="60" width="180" x="1051" y="787" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-31" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Menyimpan pendaftaran dengan status&lt;br&gt;&quot;Menunggu Pembayaran&quot;" vertex="1">
+                    <mxGeometry height="60" width="260" x="751" y="897" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-32" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Menampilkan bukti pendaftaran dan&lt;br&gt;pilihan tindak lanjut" vertex="1">
+                    <mxGeometry height="60" width="260" x="751" y="987" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-33" parent="d3XT68nShT5vCxQOYApL-1" style="rhombus;html=1;whiteSpace=wrap;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" value="Pilihan&lt;br&gt;pasien?" vertex="1">
+                    <mxGeometry height="80" width="200" x="386" y="1097" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-34" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Memilih Bayar Administrasi" vertex="1">
+                    <mxGeometry height="50" width="240" x="366" y="1232" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-35" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mencatat pembayaran dan mengubah&lt;br&gt;status menjadi &quot;Terdaftar&quot;" vertex="1">
+                    <mxGeometry height="60" width="260" x="751" y="1297" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-36" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Memilih Batalkan Pendaftaran" vertex="1">
+                    <mxGeometry height="50" width="240" x="366" y="1372" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-37" parent="d3XT68nShT5vCxQOYApL-1" style="rounded=1;arcSize=30;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mengubah status menjadi &quot;Dibatalkan&quot;&lt;br&gt;dan melepas slot jadwal" vertex="1">
+                    <mxGeometry height="60" width="260" x="751" y="1437" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-38" parent="d3XT68nShT5vCxQOYApL-1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="861" y="1527" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-39" parent="d3XT68nShT5vCxQOYApL-1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="32" width="32" x="865" y="1581" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-40" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="[slot tidak&lt;br&gt;tersedia]" vertex="1">
+                    <mxGeometry height="28" width="80" x="971" y="777" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-41" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="[slot tersedia]" vertex="1">
+                    <mxGeometry height="16" width="80" x="913" y="869" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-42" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="[memilih bayar administrasi]" vertex="1">
+                    <mxGeometry height="16" width="170" x="521" y="1197" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-43" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="[membatalkan&lt;br&gt;pendaftaran]" vertex="1">
+                    <mxGeometry height="28" width="80" x="306" y="1153" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-44" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fillColor=#ffffff;strokeColor=none;" value="[belum memilih&lt;br&gt;tindak lanjut]" vertex="1">
+                    <mxGeometry height="28" width="110" x="601" y="1103" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-45" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;" value="(include: Melihat Jadwal Dokter)" vertex="1">
+                    <mxGeometry height="14" width="240" x="761" y="392" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-46" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;" value="(include: Memeriksa Ketersediaan Jadwal)" vertex="1">
+                    <mxGeometry height="14" width="210" x="891" y="748" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-47" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;" value="(extend: Membayar Administrasi)" vertex="1">
+                    <mxGeometry height="14" width="230" x="371" y="1302" as="geometry"/>
+                </mxCell>
+                <mxCell id="qSEgYBa-xSD2JWpw3Dw9-48" parent="d3XT68nShT5vCxQOYApL-1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=10;" value="(extend: Membatalkan Pendaftaran)" vertex="1">
+                    <mxGeometry height="14" width="230" x="371" y="1432" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>

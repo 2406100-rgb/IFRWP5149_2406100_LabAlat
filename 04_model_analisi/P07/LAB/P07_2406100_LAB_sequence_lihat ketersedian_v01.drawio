@@ -1,0 +1,109 @@
+<mxfile host="65bd71144e">
+    <diagram id="9awLNe35pq8ke1GTYQas" name="Page-1">
+        <mxGraphModel dx="560" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Peminjam" vertex="1">
+                    <mxGeometry height="36" width="150" x="85" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;dashed=1;endArrow=none;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="160" y="116" as="sourcePoint"/>
+                        <mxPoint x="160" y="491" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" value=":Sistem Peminjaman" vertex="1">
+                    <mxGeometry height="36" width="150" x="385" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;dashed=1;endArrow=none;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="460" y="116" as="sourcePoint"/>
+                        <mxPoint x="460" y="491" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" value=":Peralatan" vertex="1">
+                    <mxGeometry height="36" width="150" x="685" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;dashed=1;endArrow=none;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="760" y="116" as="sourcePoint"/>
+                        <mxPoint x="760" y="491" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=44;height=20;fontSize=11;fillColor=none;strokeColor=#000000;" value="alt" vertex="1">
+                    <mxGeometry height="170" width="740" x="90" y="283" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;fillColor=#ffffff;" value="[ada peralatan tersedia]" vertex="1">
+                    <mxGeometry height="16" width="149.2" x="140" y="285" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;fillColor=#ffffff;" value="[tidak ada peralatan tersedia]" vertex="1">
+                    <mxGeometry height="16" width="184" x="98" y="371" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;dashed=1;endArrow=none;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="90" y="367" as="sourcePoint"/>
+                        <mxPoint x="830" y="367" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="275" width="12" x="454" y="162" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="72" width="12" x="754" y="201" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="160" y="172" as="sourcePoint"/>
+                        <mxPoint x="454" y="172" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="1. membuka fungsi Lihat Ketersediaan Peralatan" vertex="1">
+                    <mxGeometry height="30" width="230" x="170" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="466" y="211" as="sourcePoint"/>
+                        <mxPoint x="754" y="211" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="2. periksaKetersediaan()" vertex="1">
+                    <mxGeometry height="17" width="230" x="470" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="754" y="263" as="sourcePoint"/>
+                        <mxPoint x="466" y="263" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="daftar peralatan beserta status ketersediaan" vertex="1">
+                    <mxGeometry height="30" width="230" x="470" y="231" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="454" y="343" as="sourcePoint"/>
+                        <mxPoint x="160" y="343" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="3. menampilkan daftar peralatan beserta status ketersediaannya" vertex="1">
+                    <mxGeometry height="30" width="230" x="170" y="311" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="454" y="427" as="sourcePoint"/>
+                        <mxPoint x="160" y="427" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="menampilkan pesan tidak ada peralatan yang tersedia" vertex="1">
+                    <mxGeometry height="30" width="230" x="170" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=14;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;fontStyle=1;" value="LAB-UC01 Lihat Ketersediaan Peralatan" vertex="1">
+                    <mxGeometry height="24" width="900" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="Sequence dari skenario LAB-UC01 (Pertemuan 5); objek dari kandidat class Pertemuan 7" vertex="1">
+                    <mxGeometry height="18" width="900" x="40" y="46" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
