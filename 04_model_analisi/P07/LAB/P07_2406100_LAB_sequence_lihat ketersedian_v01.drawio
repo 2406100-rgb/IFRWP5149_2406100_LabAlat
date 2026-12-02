@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="9awLNe35pq8ke1GTYQas" name="Page-1">
-        <mxGraphModel dx="560" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="686" dy="638" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -52,7 +52,7 @@
                 <mxCell id="c13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
                     <mxGeometry height="72" width="12" x="754" y="201" as="geometry"/>
                 </mxCell>
-                <mxCell id="c14" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c14" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="160" y="172" as="sourcePoint"/>
                         <mxPoint x="454" y="172" as="targetPoint"/>
@@ -79,7 +79,7 @@
                 <mxCell id="c19" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="daftar peralatan beserta status ketersediaan" vertex="1">
                     <mxGeometry height="30" width="230" x="470" y="231" as="geometry"/>
                 </mxCell>
-                <mxCell id="c20" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c20" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="343" as="sourcePoint"/>
                         <mxPoint x="160" y="343" as="targetPoint"/>
@@ -88,7 +88,7 @@
                 <mxCell id="c21" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="3. menampilkan daftar peralatan beserta status ketersediaannya" vertex="1">
                     <mxGeometry height="30" width="230" x="170" y="311" as="geometry"/>
                 </mxCell>
-                <mxCell id="c22" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c22" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="427" as="sourcePoint"/>
                         <mxPoint x="160" y="427" as="targetPoint"/>

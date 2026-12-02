@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="9xGn0LU1s_LDp9_sB4lF" name="Page-1">
-        <mxGraphModel dx="560" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="564" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -100,7 +100,7 @@
                 <mxCell id="c25" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="daftar pengajuan" vertex="1">
                     <mxGeometry height="17" width="230" x="470" y="244" as="geometry"/>
                 </mxCell>
-                <mxCell id="c26" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c26" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="315" as="sourcePoint"/>
                         <mxPoint x="160" y="315" as="targetPoint"/>
@@ -109,7 +109,7 @@
                 <mxCell id="c27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="2. menampilkan daftar pengajuan yang berstatus Menunggu Keputusan" vertex="1">
                     <mxGeometry height="30" width="230" x="170" y="283" as="geometry"/>
                 </mxCell>
-                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="441" as="sourcePoint"/>
                         <mxPoint x="160" y="441" as="targetPoint"/>
@@ -118,7 +118,7 @@
                 <mxCell id="c29" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="menampilkan pesan pengajuan tidak dapat diproses" vertex="1">
                     <mxGeometry height="30" width="230" x="170" y="409" as="geometry"/>
                 </mxCell>
-                <mxCell id="c30" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c30" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="160" y="517" as="sourcePoint"/>
                         <mxPoint x="454" y="517" as="targetPoint"/>
@@ -145,7 +145,7 @@
                 <mxCell id="c35" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="status Disetujui" vertex="1">
                     <mxGeometry height="17" width="230" x="470" y="617" as="geometry"/>
                 </mxCell>
-                <mxCell id="c36" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c36" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="688" as="sourcePoint"/>
                         <mxPoint x="160" y="688" as="targetPoint"/>
@@ -172,7 +172,7 @@
                 <mxCell id="c41" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="status Ditolak" vertex="1">
                     <mxGeometry height="17" width="230" x="470" y="792" as="geometry"/>
                 </mxCell>
-                <mxCell id="c42" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c42" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="454" y="863" as="sourcePoint"/>
                         <mxPoint x="160" y="863" as="targetPoint"/>

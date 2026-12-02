@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="ZkU8zABEL8KWyMJ8RU4K" name="Page-1">
-        <mxGraphModel dx="718" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="305" dy="283" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -106,7 +106,7 @@
                 <mxCell id="c27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="1. membuka fungsi Catat Pengembalian Peralatan" vertex="1">
                     <mxGeometry height="30" width="230" x="160" y="140" as="geometry"/>
                 </mxCell>
-                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="224" as="sourcePoint"/>
                         <mxPoint x="150" y="224" as="targetPoint"/>
@@ -124,7 +124,7 @@
                 <mxCell id="c31" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="3. memilih peminjaman yang dikembalikan" vertex="1">
                     <mxGeometry height="17" width="230" x="160" y="244" as="geometry"/>
                 </mxCell>
-                <mxCell id="c32" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c32" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="402" as="sourcePoint"/>
                         <mxPoint x="150" y="402" as="targetPoint"/>
@@ -178,7 +178,7 @@
                 <mxCell id="c43" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="data pengembalian" vertex="1">
                     <mxGeometry height="17" width="230" x="410" y="790" as="geometry"/>
                 </mxCell>
-                <mxCell id="c44" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c44" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="406" y="861" as="sourcePoint"/>
                         <mxPoint x="894" y="861" as="targetPoint"/>
@@ -187,7 +187,7 @@
                 <mxCell id="c45" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="6. mengubah status peminjaman menjadi Selesai" vertex="1">
                     <mxGeometry height="30" width="230" x="410" y="829" as="geometry"/>
                 </mxCell>
-                <mxCell id="c46" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c46" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="913" as="sourcePoint"/>
                         <mxPoint x="150" y="913" as="targetPoint"/>

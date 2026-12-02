@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="rwdOfoUKNsLwU7wdcWsZ" name="Page-1">
-        <mxGraphModel dx="651" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="133" dy="123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -58,7 +58,7 @@
                 <mxCell id="n24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
                     <mxGeometry height="322" width="12" x="394" y="162" as="geometry"/>
                 </mxCell>
-                <mxCell id="n1" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="n1" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="150" y="192" as="sourcePoint"/>
                         <mxPoint x="394" y="192" as="targetPoint"/>
@@ -85,7 +85,7 @@
                 <mxCell id="n6" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="nilai semester dan status publikasi" vertex="1">
                     <mxGeometry height="15" width="226" x="414" y="261" as="geometry"/>
                 </mxCell>
-                <mxCell id="n9" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="n9" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="378" as="sourcePoint"/>
                         <mxPoint x="150" y="378" as="targetPoint"/>
@@ -94,7 +94,7 @@
                 <mxCell id="n10" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="3. menampilkan KHS berisi daftar mata kuliah, nilai, dan indeks prestasi semester" vertex="1">
                     <mxGeometry height="41" width="232" x="158" y="336" as="geometry"/>
                 </mxCell>
-                <mxCell id="n13" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="n13" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="456" as="sourcePoint"/>
                         <mxPoint x="150" y="456" as="targetPoint"/>
